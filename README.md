@@ -1,115 +1,63 @@
-# Osumare – Full Stack Developer Intern Assignment
+# Osumare – Frontend Landing Page
 
-This repository contains my submission for the Full Stack Developer Intern assignment at Osumare Marketing Solutions Pvt. Ltd.
+This project is my frontend assignment submission for the Full Stack Developer Intern position at Osumare Marketing Solutions Pvt. Ltd.
 
 ## Project Overview
 
-The assignment consists of two parts:
-
-1. **Frontend:** A responsive landing page recreated based on the provided Figma design.
-2. **Backend:** A REST API for managing tasks using Node.js and Express.js.
+A responsive landing page developed by recreating the provided Figma design using HTML, CSS, and JavaScript.
 
 ## Technologies Used
 
-### Frontend
 - HTML5
 - CSS3
 - JavaScript
 
-### Backend
-- Node.js
-- Express.js
-- JavaScript
-- REST API
+## Features
+
+- Responsive landing page design.
+- Layout recreated based on the provided Figma reference.
+- Custom images, icons, and assets.
+- FAQ accordion functionality.
+- Smooth scrolling to the contact section.
+- Contact form with input validation.
+- Organized and reusable CSS styling.
 
 ## Project Structure
 
 ```text
-osumare-assignment/
+osumare-frontend/
 │
-├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   ├── script.js
-│   └── assets/
+├── index.html
+├── style.css
+├── script.js
+├── README.md
 │
-├── backend/
-│   ├── server.js
-│   ├── routes/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── package.json
-│   └── README.md
-│
-└── README.md
+└── assets/
+    ├── images
+    ├── icons
+    └── other design assets
 ```
 
-## Frontend Features
+## How to Run Locally
 
-- Responsive landing page.
-- Design recreated using the provided Figma reference.
-- Custom images and assets.
-- FAQ accordion interaction.
-- Smooth scrolling to the contact section.
-- Contact form with input validation.
-
-## Backend Features
-
-- Create a task.
-- Retrieve all tasks.
-- Retrieve a task by ID.
-- Update a task.
-- Delete a task.
-- Input validation and error handling.
-- Pagination support.
-
-## How to Run
-
-### Frontend
-
-1. Open the `frontend` folder.
-2. Open `index.html` in your browser.
-
-### Backend
-
-1. Open the `backend` folder in the terminal.
-2. Install dependencies:
+1. Clone this repository:
 
 ```bash
-npm install
+git clone YOUR_FRONTEND_REPOSITORY_URL
 ```
 
-3. Start the server:
+2. Open the project folder in VS Code.
 
-```bash
-npm run dev
-```
+3. Open `index.html` in your browser.
 
-4. The API runs at:
+You can also use the VS Code Live Server extension to run the project locally.
 
-```text
-http://localhost:5050
-```
+## Design Reference
 
-## API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/tasks` | Get all tasks |
-| GET | `/tasks/:id` | Get a task by ID |
-| POST | `/tasks` | Create a task |
-| PUT | `/tasks/:id` | Update a task |
-| DELETE | `/tasks/:id` | Delete a task |
-
-Pagination example:
-
-```text
-GET /tasks?page=1&limit=2
-```
+[Figma Landing Page Design](https://www.figma.com/design/pZ8hjft3HbvPW6A5LErWXe/Landing-page-design?node-id=0-1&p=f)
 
 ## Author
 
 **Kashish Surana**
 
-Full Stack Developer Intern Assignment  
-Osumare Marketing Solutions Pvt. Ltd.
+Frontend Assignment – Osumare Marketing Solutions Pvt. Ltd.
