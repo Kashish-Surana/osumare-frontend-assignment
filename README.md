@@ -54,7 +54,7 @@ You can also use the VS Code Live Server extension to run the project locally.
 
 ## Design Reference
 
-[Figma Landing Page Design](https://www.figma.com/design/pZ8hjft3HbvPW6A5LErWXe/Landing-page-design?node-id=0-1&p=f)
+[Figma Landing Page Design](https://www.figma.com/design/pZ8hjft3HbvPW6A5LErWXe/Landing-page-design?node-id=1-982&t=lS07leNuAltkBZQB-0)
 
 ## Author
 
